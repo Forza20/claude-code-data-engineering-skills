@@ -22,10 +22,20 @@ Input: none, or the area to check.
 8. A document nobody has read yet: what it adds to the knowledge.
 9. Keep it short: what repeats another file is cut and linked.
 10. Report every finding as a proposal: the file, what it says, what is true.
+11. Run the final check below, and report its result.
 
 ## Output
 
 A list of proposals, one per finding: the file, what it says, what is true, and the change. After the yes, the approved changes in the knowledge files.
+
+## Final check
+
+Measure every line and report it as passed or failed, with the numbers. Fix what fails and check again. What still fails, or could not be measured, is reported as such, never left out.
+
+1. Every path and folder CLAUDE.md names exists, and every skill in the skills folder is listed in CLAUDE.md (0 missing).
+2. Every proposal has the file, what it says, what is true, and the source that proves it: code, data or a run.
+3. After the yes, the number of changed passages equals the number of approved proposals, and nothing else changed.
+4. All 9 areas are reported with their number of findings, also when it is 0.
 
 ## Reads
 

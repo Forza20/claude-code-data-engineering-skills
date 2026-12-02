@@ -22,10 +22,21 @@ Input: none, it reads the whole repo.
 9. Data catalog: every table and column, with a sample and a description. Personal data is masked in the samples.
 10. When the project is big, ask how many agents may run, give one agent per page, and let every agent check its page against the repo.
 11. Build the site and say where to open it.
+12. Run the final check below, and report its result.
 
 ## Output
 
 One folder of HTML files, like [references/](references/): [index.html](references/index.html) as the hub and one page per tool, nothing fetched from the network. Read them for the layout before you write the builder.
+
+## Final check
+
+Measure every line and report it as passed or failed, with the numbers. Fix what fails and check again. What still fails, or could not be measured, is reported as such, never left out.
+
+1. The site builder runs from a clean checkout with exit code 0 and writes every page.
+2. Two builds in a row give the same files, apart from the build time.
+3. 0 fetches from the network and 0 external scripts or styles in the pages.
+4. The tables in the lineage and the catalog equal the tables in the metadata, and 0 links between the pages are dead.
+5. 0 unmasked personal values in the catalog samples.
 
 ## Reads
 
