@@ -22,10 +22,21 @@ Input: the table to serve.
 8. Releases: the release notes, the number diff between the versions, and the corrections the consumers reported.
 9. Contract: the data contract with the consumers, in the Open Data Contract Standard.
 10. Add the product to the data products page, where the consumers browse.
+11. Run the final check below, and put its result on the page.
 
 ## Output
 
 One HTML file, like [references/data-products.html](references/data-products.html): the data products page with every product, and each product with its tabs, from the overview to the contract. Read it for the layout before you write the page.
+
+## Final check
+
+Measure every line on the finished page and show it as passed or failed, with the numbers. Fix what fails and check again. What still fails is reported as failed, never left out.
+
+1. Every starter query runs without an error and returns at least one row.
+2. Every metric has its rule and a yes or no for "safe to sum", and its value, computed again from the table, differs by 0.
+3. The grain holds: the row count of the table equals the count of distinct grain keys.
+4. The contract validates against the schema of the Open Data Contract Standard, with 0 errors.
+5. The product is on the data products page with all its tabs, and `git diff` shows 0 changes to a table or to SQL.
 
 ## Reads
 

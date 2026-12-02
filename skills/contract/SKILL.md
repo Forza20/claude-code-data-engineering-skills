@@ -21,10 +21,21 @@ Input: the name of the source, with its profile and its metadata.
 7. The change process: the version of the contract, and how many days before a change the source announces it.
 8. Write it in the Open Data Contract Standard, one file per source, and validate it against the schema of the standard.
 9. List the open points for the meeting with the source owner.
+10. Run the final check below, and report its result.
 
 ## Output
 
 One YAML file per source, like [references/purchasing.odcs.yaml](references/purchasing.odcs.yaml): the format, the schema with the keys and the required columns, the quality rules, the delivery, the owner, the support channel and the change process.
+
+## Final check
+
+Measure every line and report it as passed or failed, with the numbers. Fix what fails and check again. What still fails, or could not be measured, is reported as such, never left out.
+
+1. The YAML file validates against the schema of the Open Data Contract Standard, with 0 errors.
+2. The schema equals the metadata file: the same tables, columns, types and keys (0 differences).
+3. Every finding the profile marked for the contract is in the contract or in the open points (0 lost).
+4. All seven parts are filled: the format, the schema, the quality rules, the delivery, the owner, the support channel and the change process. An empty part is an open point.
+5. The contract holds 0 transformations and 0 SQL.
 
 ## Reads
 
