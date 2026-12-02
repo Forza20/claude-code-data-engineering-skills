@@ -18,10 +18,21 @@ Input: none, or the change to document.
 4. Check every guide against the code: every path exists, every name is the name in the code.
 5. Link the facts instead of copying them. A source, a business term or a rule links to its page in the knowledge, and a repeated passage becomes a link.
 6. Report what was out of date and what is now written.
+7. Run the final check below, and report its result.
 
 ## Output
 
 The runbook and the how-to guides as Markdown files in the docs folder, every command and every path checked against the code.
+
+## Final check
+
+Measure every line and report it as passed or failed, with the numbers. Fix what fails and check again. What still fails, or could not be measured, is reported as such, never left out.
+
+1. Every command in the runbook gives exit code 0 with --help or a dry run (N of N).
+2. Every path in the docs exists (0 dead).
+3. Every name of a function, table, script or flag in the docs is found in the code (0 missing).
+4. Every change from step 1 is covered in the docs, or listed as "nothing to document".
+5. Every link in the docs opens its target (0 dead).
 
 ## Reads
 
