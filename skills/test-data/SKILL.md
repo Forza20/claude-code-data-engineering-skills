@@ -19,10 +19,21 @@ Input: the function or the table under test.
 5. A second delivery with drift: a renamed column that the schema check must stop.
 6. The fixtures beside the tests, never in the data folders.
 7. Run the tests and report which passed.
+8. Run the final check below, and report its result.
 
 ## Output
 
 The test files beside the tests: the input rows, the injected faults, the expected result written first, and the test that compares them.
+
+## Final check
+
+Measure every line and report it as passed or failed, with the numbers. Fix what fails and check again. What still fails, or could not be measured, is reported as such, never left out.
+
+1. Every edge case from step 1 has at least one fixture and one test (N of N).
+2. The four injected faults and the second delivery with drift exist, each with its expected result.
+3. The expected result was written before the code under test.
+4. The tests ran: N of N passed, and the schema check stopped the renamed column.
+5. 0 files under the data folders, and 0 rows taken from production data.
 
 ## Reads
 

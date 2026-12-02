@@ -28,10 +28,21 @@ Input: the folder, the inventory or the documentation of the old estate.
 14. Plan the parallel run: old and new side by side, every output compared, for how long, before the cutover.
 15. Plan the history load, the cutover, the rollback and the decommission of the old jobs.
 16. Write the migration plan, decisions marked open for the data engineer.
+17. Run the final check below, and report its result.
 
 ## Output
 
 One migration plan: the inventory and its ratings, the cut list, the target, the waves, the scenarios, the acceptance numbers, the parallel run, the cutover and the rollback, with the open decisions marked.
+
+## Final check
+
+Measure every line and report it as passed or failed, with the numbers. Fix what fails and check again. What still fails, or could not be measured, is reported as such, never left out.
+
+1. Every old output has one row in the map, to its new output or to the cut list with its reason (N of N).
+2. Every job in the inventory has its three plain lines and its four ratings: risk, size, value, dead or alive.
+3. Every output has its acceptance numbers with the tolerance.
+4. At least two target platforms are compared on the same requirements, and the three scenarios each have the effort and the risk.
+5. Every wave has its parallel run and its rollback, and the open decisions are counted and marked.
 
 ## Reads
 

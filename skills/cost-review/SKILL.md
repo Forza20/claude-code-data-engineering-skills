@@ -20,10 +20,21 @@ Input: the period, the last month by default.
 6. The spikes: which day, which job, and which change caused it.
 7. Proposals, each with the saving per month and the risk, in order of the saving.
 8. Give the result as one web page.
+9. Run the final check below, and put its result on the page.
 
 ## Output
 
 One HTML file: the cost of the period on top, the top jobs, the cost per run, the storage bill, the idle spend, the spikes, and the proposals last.
+
+## Final check
+
+Measure every line on the finished page and show it as passed or failed, with the numbers. Fix what fails and check again. What still fails is reported as failed, never left out.
+
+1. The cost of the jobs, the storage and the idle spend add up to the bill of the period, to 0.5 %.
+2. Every spike has its day, its job and the change behind it, a commit or a run, or the words "cause unknown".
+3. Every proposal has its saving per month and its risk, and the total saving is not more than the cost it cuts from.
+4. The top 10 is in order of cost, and every job says what it produces.
+5. The HTML file opens, has the six parts of the Output, and every number on it is found in the billing or usage records.
 
 ## Reads
 

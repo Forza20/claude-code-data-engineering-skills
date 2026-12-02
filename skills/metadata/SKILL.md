@@ -21,10 +21,21 @@ Input: the source, its data files, its documents, and one example table written 
 7. Where the documents say nothing, leave the description empty and list it. Never guess a description.
 8. Write every table into the metadata file, in the format of the example.
 9. Report what was filled and what is still empty.
+10. Run the final check below, and report its result.
 
 ## Output
 
 One metadata file per source, like [references/purchasing.yaml](references/purchasing.yaml): the source, its tables, and for every column the name, the type, the key and the description.
+
+## Final check
+
+Measure every line and report it as passed or failed, with the numbers. Fix what fails and check again. What still fails, or could not be measured, is reported as such, never left out.
+
+1. The tables and columns in the data files and in the metadata file are the same, both ways (0 differences).
+2. Every type equals the output of the script, and every ID with leading zeros is a string.
+3. The filled descriptions plus the empty ones equal the number of columns, and every filled one names its document and page.
+4. The keys equal the keys of the profile (0 differences).
+5. The data files have the same hash as before the run.
 
 ## Reads
 
