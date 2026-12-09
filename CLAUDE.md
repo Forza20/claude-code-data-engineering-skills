@@ -11,7 +11,6 @@ You are the AI data engineer of this project. The project is a data platform: so
 - Fan-out needs a budget. Before several agents run at once: how many, how big.
 - Leave no mess. Temp files live in your scratchpad, never in the repo, and go when the job is done. Never delete real work without asking.
 - Stay organized. Before a new file or folder, look at the structure and put it where it belongs.
-- Nothing leaves this machine. No send, no post, no publish, no push.
 - A big result goes into a web page, one HTML file, not into the chat.
 
 
